@@ -101,51 +101,60 @@ body:after{background:linear-gradient(180deg,rgba(223,205,186,.07),transparent 5
 @media(max-width:1050px){.detail{grid-template-columns:minmax(150px,1fr) minmax(220px,2fr)}}
 @media(max-width:700px){.wordmark{font-size:19px}.intro h1{font-size:30px}.intro p{font-size:11px}.stage{height:350px}.tile{width:29%;height:90%}.detail{grid-template-columns:1fr}}
 
-/* Largeur fixe du bandeau de détail : indépendante de la miniature affichée */
-.detail{
-  display:grid;
+/* Grille du bandeau de détail : largeur stable, colonnes sans débordement */
+.pf,
+.pf > section{
   width:100%;
-  max-width:100%;
   min-width:0;
-  box-sizing:border-box;
-  grid-template-columns:18% 29% 34% 19%;
+}
+.detail{
+  display:grid !important;
+  width:100% !important;
+  max-width:100% !important;
+  min-width:0 !important;
+  margin-inline:0 !important;
+  box-sizing:border-box !important;
+  grid-template-columns:
+    minmax(0,1.05fr)
+    minmax(0,1.55fr)
+    minmax(0,1.8fr)
+    minmax(0,.95fr) !important;
+  gap:22px;
   align-items:stretch;
 }
 .detail > *{
-  min-width:0;
+  min-width:0 !important;
   max-width:100%;
   box-sizing:border-box;
 }
 .detail .visual{
   display:block;
-  width:100%;
-  max-width:100%;
+  width:100% !important;
+  max-width:100% !important;
   min-width:0;
-  height:220px;
-  min-height:220px;
+  height:100%;
+  min-height:190px;
   object-fit:contain;
   object-position:center;
 }
-.detail > div,
 .detail .facts,
 .detail .key{
   overflow-wrap:anywhere;
 }
 @media(max-width:1050px){
   .detail{
-    width:100%;
-    max-width:100%;
-    grid-template-columns:minmax(0,1fr) minmax(0,2fr);
+    grid-template-columns:minmax(0,1fr) minmax(0,2fr) !important;
   }
-  .detail > *{min-width:0}
 }
 @media(max-width:700px){
   .detail{
-    width:100%;
-    max-width:100%;
-    grid-template-columns:minmax(0,1fr);
+    grid-template-columns:minmax(0,1fr) !important;
+    gap:16px;
   }
-  .detail .visual{height:190px;min-height:190px}
+  .detail .visual{
+    height:190px;
+    min-height:190px;
+  }
 }
 
 </style></head><body><main class="pf"><header class="top"><div class="wordmark">CORA FLORES</div><div class="right"><div class="contacts"><a href="https://wa.me/34611428949" target="_blank" rel="noopener noreferrer">+34 611 428 949</a><a href="mailto:bonjour@coraflores.com">bonjour@coraflores.com</a></div><div class="langs"><button data-lang="0">FR</button><button data-lang="1">EN</button><button data-lang="2">ES</button></div></div></header><section class="intro"><div class="eyebrow">PORTFOLIO</div><h1 id="heading">Expériences &amp; réalisations</h1><p id="subtitle"></p></section><section aria-label="Portfolio"><div class="stage" id="stage"><button class="arrow prev" id="prev" aria-label="Précédent">‹</button><button class="arrow next" id="next" aria-label="Suivant">›</button></div><div class="dots" id="dots"></div><article class="detail" aria-live="polite"><img class="visual" id="visual" alt=""><div><small id="brand"></small><h2 id="title"></h2><p id="desc"></p><div class="tags" id="tags"></div></div><div class="facts" id="facts"></div><aside class="key"><h3 id="keylabel"></h3><div class="period" id="period"></div><hr><h3 id="clientlabel"></h3><p id="clients"></p></aside></article></section></main><script>
