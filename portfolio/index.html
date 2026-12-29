@@ -1226,7 +1226,7 @@ body:before{filter:blur(2.2px)!important;transform:scale(1.015)}
 /* FINAL — composition conforme à la maquette : grand bloc éditorial + 3 lignes */
 .detail{
   display:grid!important;
-  grid-template-columns:190px minmax(0,1.55fr) minmax(0,1.25fr)!important;
+  grid-template-columns:190px minmax(0,1.35fr) minmax(0,1.45fr)!important;
   grid-template-rows:1fr!important;
   gap:24px!important;
   align-items:center!important;
@@ -1264,8 +1264,8 @@ body:before{filter:blur(2.2px)!important;transform:scale(1.015)}
   grid-auto-flow:row!important;
   align-items:stretch!important;align-content:stretch!important;align-self:stretch!important;
   width:100%!important;height:100%!important;min-width:0!important;min-height:0!important;
-  margin:0!important;padding:0 0 0 22px!important;
-  border:0!important;border-left:1px solid rgba(185,169,145,.72)!important;
+  margin:0!important;padding:0!important;
+  border:0!important;
   gap:0!important;
 }
 .detail > .facts > .fact,
@@ -1281,9 +1281,7 @@ body:before{filter:blur(2.2px)!important;transform:scale(1.015)}
   width:auto!important;height:auto!important;min-width:0!important;
   margin:0!important;padding:12px 0!important;border:0!important;
 }
-.detail > .facts > .fact + .fact{
-  border-top:1px solid rgba(185,169,145,.58)!important;
-}
+
 .detail > .facts > .fact svg{
   grid-column:1!important;grid-row:1!important;
   width:21px!important;height:21px!important;margin:0!important;
@@ -1306,7 +1304,7 @@ body:before{filter:blur(2.2px)!important;transform:scale(1.015)}
   .detail{height:auto!important;min-height:270px!important;max-height:none!important;grid-template-columns:155px minmax(0,1fr)!important;grid-template-rows:auto auto!important;padding:22px!important}
   .detail > .visual{grid-column:1!important;grid-row:1!important;width:155px!important;height:130px!important;min-height:130px!important;max-height:130px!important}
   .detail > .detail-copy{grid-column:2!important;grid-row:1!important}
-  .detail > .facts{grid-column:1/-1!important;grid-row:2!important;grid-template-columns:minmax(0,1fr)!important;grid-template-rows:repeat(3,auto)!important;height:auto!important;min-height:0!important;padding:14px 0 0!important;border-left:0!important;border-top:1px solid rgba(185,169,145,.72)!important}
+  .detail > .facts{grid-column:1/-1!important;grid-row:2!important;grid-template-columns:minmax(0,1fr)!important;grid-template-rows:repeat(3,auto)!important;height:auto!important;min-height:0!important;padding:14px 0 0!important;border:0!important}
   .detail > .facts > .fact,.detail > .facts > .fact:first-child,.detail > .facts > .fact:nth-child(2),.detail > .facts > .fact:nth-child(3){grid-template-columns:24px minmax(105px,.72fr) minmax(0,1.55fr)!important;grid-row:auto!important;padding:12px 0!important}
 }
 @media(max-width:700px){
