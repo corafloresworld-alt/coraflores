@@ -1398,6 +1398,21 @@ body:before{filter:blur(2.2px)!important;transform:scale(1.015)}
   .intro p{font-size:10px!important;letter-spacing:.035em!important}
 }
 
+
+/* Header : réduire nettement la marque et la navigation */
+.wordmark{
+  font-size:clamp(13px,1.05vw,17px)!important;
+  letter-spacing:.14em!important;
+}
+.top-nav{
+  font-size:clamp(9px,.72vw,11px)!important;
+  letter-spacing:.17em!important;
+}
+@media(max-width:700px){
+  .wordmark{font-size:15px!important;letter-spacing:.12em!important}
+  .top-nav{font-size:8px!important;letter-spacing:.12em!important}
+}
+
 </style></head><body><main class="pf"><header class="top">
   <div class="brand-side">
     <div class="wordmark">CORA FLORES</div>
