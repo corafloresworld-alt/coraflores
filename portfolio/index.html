@@ -1423,6 +1423,40 @@ body:before{
   filter:none!important;
   opacity:0!important;
 }
+
+/* Cadrage individuel des visuels : conserver les sujets entiers, sans zoom excessif */
+.tile[data-card="2"] .photo{
+  width:100%!important;
+  left:0!important;
+  height:76%!important;
+  object-fit:contain!important;
+  object-position:center bottom!important;
+  mask-image:linear-gradient(to bottom,transparent 0%,rgba(0,0,0,.16) 12%,#000 28%)!important;
+}
+.tile[data-card="3"] .photo{
+  width:100%!important;
+  left:0!important;
+  height:76%!important;
+  object-fit:contain!important;
+  object-position:center bottom!important;
+  mask-image:linear-gradient(to bottom,transparent 0%,rgba(0,0,0,.16) 12%,#000 28%)!important;
+}
+.tile[data-card="6"] .photo{
+  width:100%!important;
+  left:0!important;
+  height:84%!important;
+  object-fit:contain!important;
+  object-position:center bottom!important;
+  mask-image:linear-gradient(to bottom,transparent 0%,rgba(0,0,0,.12) 10%,#000 25%)!important;
+}
+.tile[data-card="7"] .photo{
+  width:100%!important;
+  left:0!important;
+  height:84%!important;
+  object-fit:contain!important;
+  object-position:center bottom!important;
+  mask-image:linear-gradient(to bottom,transparent 0%,rgba(0,0,0,.12) 10%,#000 25%)!important;
+}
 </style></head><body><main class="pf"><header class="top">
   <div class="brand-side">
     <div class="wordmark">CORA FLORES</div>
